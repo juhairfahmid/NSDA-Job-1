@@ -1,0 +1,7 @@
+Run the following commands in terminal 
+
+git clone https://github.com/juhairfahmid/NSDA-Job-1.git .
+python -m venv env 
+.\env\Scripts\activate
+pip install Django
+python manage.py runserver
